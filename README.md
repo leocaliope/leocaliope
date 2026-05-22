@@ -66,6 +66,12 @@ Let’s connect 🚀
 
 ---
 
+##Rocketseat
+
+<a href="https://app.rocketseat.com.br/me/leocaliope"><img src="https://app.rocketseat.com.br/api/rocketid/share?slug=leocaliope&type=card" width="280" alt="Leonardo Caliope's Rocket ID"/></a>
+
+---
+
 ## ⚙️ Tech Stack
 
 <p align="center">
