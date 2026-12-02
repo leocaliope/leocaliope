@@ -19,17 +19,26 @@ Node.js · TypeScript · Python · APIs · Integrations · RPA · AI
 I turn manual business processes into integrated software, from requirements and architecture to production. **10+ years** building internal systems, SaaS platforms, APIs, RPAs and data solutions, mostly in the **financial and investment market**. Today I build custom solutions and SaaS products at **[Seek4Tech](https://www.seek4.tech)**.
 
 ### 🛠️ Stack
-
+ 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,ts,nestjs,py,react,nextjs,postgres,mongodb,docker,aws,azure,gcp&perline=12" />
 </p>
-
+### 🚀 Products I've Built
+ 
+| Product | What it does |
+|---|---|
+| **4AI** | CRM platform for investment advisors |
+| **SDR AI** | AI-powered SDR that handles first contact with leads and books the first meeting |
+| **School Canteen System** | Management system for private school canteens |
+| **BarFlow** | Management system for wine shops, bars and restaurants |
+| **SpaDayPet** | Management system for pet shops |
+ 
 ### ⚡ Highlights
-
-- 👥 Led a team of **8 developers** as Tech Lead — architecture, code review and 1:1s
+ 
+- 👥 Led a team of developers as Tech Lead — architecture, code review and 1:1s
 - 🔄 Migrated financial analysis tools from **R to Node.js**, running legacy and new platform side by side
-- 📈 Rolled out a centralized **CRM for 20 users** that brings marketing, sales and support into one place
-- 🤖 Built **RPAs** that pull data from investment platforms (XP) and automate back-office account transfers
+- 📈 Rolled out a centralized **CRM for +150 users** that brings marketing, sales and support into one place
+- 🤖 Built **RPAs** that pull data from investment platforms (XP, BTG, Safra) and automate back-office account transfers
 - 💬 Built **WhatsApp bots** that open and track service orders
 
 <details>
