@@ -7,7 +7,6 @@ Node.js · TypeScript · Python · APIs · Integrations · RPA · AI
 
 <a href="https://leocaliope.dev"><img src="https://img.shields.io/badge/Portfolio-leocaliope.dev-000?style=flat-square&logo=githubpages&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/leonardo-caliope/"><img src="https://img.shields.io/badge/LinkedIn-leonardo--caliope-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:leo.caliope@hotmail.com"><img src="https://img.shields.io/badge/Email-leo.caliope@hotmail.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white"/></a>
 <a href="https://www.seek4.tech"><img src="https://img.shields.io/badge/Company-Seek4Tech-6f42c1?style=flat-square"/></a>
 <a href="https://app.rocketseat.com.br/me/leocaliope"><img src="https://img.shields.io/badge/Rocketseat-leocaliope-8257E5?style=flat-square&logo=rocket&logoColor=white"/></a>
 
