@@ -2,46 +2,52 @@
 
 # Leonardo Caliope
 
-**Full-Stack Developer · Node.js / NestJS · Automation (RPA & AI) · Cloud**
+**Software & Automation Engineer · Solutions Engineering**<br>
+Node.js · TypeScript · Python · APIs · Integrations · RPA · AI
 
 <a href="https://leocaliope.dev"><img src="https://img.shields.io/badge/Portfolio-leocaliope.dev-000?style=flat-square&logo=githubpages&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/leonardo-caliope/"><img src="https://img.shields.io/badge/LinkedIn-leonardo--caliope-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:leo.caliope@hotmail.com"><img src="https://img.shields.io/badge/Email-leo.caliope@hotmail.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white"/></a>
 <a href="https://www.seek4.tech"><img src="https://img.shields.io/badge/Company-Seek4Tech-6f42c1?style=flat-square"/></a>
 <a href="https://app.rocketseat.com.br/me/leocaliope"><img src="https://img.shields.io/badge/Rocketseat-leocaliope-8257E5?style=flat-square&logo=rocket&logoColor=white"/></a>
+
+📍 São Paulo, Brazil · 🇧🇷 Native · 🇺🇸 Professional English
 
 </div>
 
 ---
 
-I build scalable systems, APIs and automations that solve real business problems, from architecture to production. **10+ years** of experience, founder of **[Seek4Tech](https://www.seek4.tech)**, where I build and validate my own products.
-
-🟢 **Open to work:** Full-Stack or Backend (Node.js) roles.
+I turn manual business processes into integrated software — from requirements and architecture to production. **6+ years** building internal systems, SaaS platforms, APIs, RPAs and data solutions, mostly in the **financial and investment market**. Today I build custom solutions and SaaS products at **[Seek4Tech](https://www.seek4.tech)**.
 
 ### 🛠️ Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,js,react,express,py,postgres,mongodb,mysql,docker,aws,gcp,azure,terraform,nginx,github&perline=8" />
+  <img src="https://skillicons.dev/icons?i=nodejs,ts,nestjs,py,react,nextjs,postgres,mongodb,docker,aws,azure,gcp&perline=12" />
 </p>
 
 ### ⚡ Highlights
 
-- Designed end-to-end architectures and took them to production
-- Led teams and set quality & security standards
-- Built RPA solutions that cut operational costs and manual errors
-- Shipped SaaS platforms, APIs and automation systems at Seek4Tech
+- 👥 Led a team of **8 developers** as Tech Lead — architecture, code review and 1:1s
+- 🔄 Migrated financial analysis tools from **R to Node.js**, running legacy and new platform side by side
+- 📈 Rolled out a centralized **CRM for 20 users** that brings marketing, sales and support into one place
+- 🤖 Built **RPAs** that pull data from investment platforms (XP) and automate back-office account transfers
+- 💬 Built **WhatsApp bots** that open and track service orders
 
 <details>
-<summary><b>What I do</b></summary>
+<summary><b>💼 Experience</b></summary>
 <br>
 
-| Area | Focus |
-|---|---|
-| 💻 Full-Stack | Node.js (NestJS) + React, clean architecture, performance |
-| 🏗️ Architecture | Secure, scalable systems aligned with business goals |
-| 🤖 Automation | RPA bots and AI workflows that remove manual work |
-| 🔗 APIs & Integrations | Robust APIs connecting platforms and data |
-| ☁️ Cloud | AWS and GCP deployments, reliability and scale |
-| 🗄️ Data | PostgreSQL, MongoDB, data-driven systems |
+| Company | Role | Period |
+|---|---|---|
+| [Seek4Tech](https://www.seek4.tech) | Software & Automation Engineer | 2025 – now |
+| GWE Capital | Technical Lead, Solutions & Automation | 2024 – 2025 |
+| NextCap Asset | Tech Lead | 2023 – 2024 |
+| THEO3 Investimentos | Full-Stack Developer | 2022 – 2023 |
+| Speed Invest | Full-Stack Developer | 2021 – 2022 |
+| Yiyi Games | Back-End Developer | 2021 – 2022 |
+| EWZ Capital | Full-Stack Developer | 2019 – 2021 |
+
+Full details on [LinkedIn](https://www.linkedin.com/in/leonardo-caliope/).
 
 </details>
 
