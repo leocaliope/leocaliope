@@ -30,7 +30,7 @@ I turn manual business processes into integrated software, from requirements and
 |---|---|
 | **4AI** | CRM platform for investment advisors |
 | **SDR AI** | AI-powered SDR that handles first contact with leads and books the first meeting |
-| **School Canteen System** | Management system for private school canteens |
+| **payLanche** | Management system for private school canteens |
 | **BarFlow** | Management system for wine shops, bars and restaurants |
 | **SpaDayPet** | Management system for pet shops |
  
