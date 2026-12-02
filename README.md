@@ -17,7 +17,7 @@ Node.js · TypeScript · Python · APIs · Integrations · RPA · AI
 
 ---
 
-I turn manual business processes into integrated software — from requirements and architecture to production. **6+ years** building internal systems, SaaS platforms, APIs, RPAs and data solutions, mostly in the **financial and investment market**. Today I build custom solutions and SaaS products at **[Seek4Tech](https://www.seek4.tech)**.
+I turn manual business processes into integrated software, from requirements and architecture to production. **10+ years** building internal systems, SaaS platforms, APIs, RPAs and data solutions, mostly in the **financial and investment market**. Today I build custom solutions and SaaS products at **[Seek4Tech](https://www.seek4.tech)**.
 
 ### 🛠️ Stack
 
@@ -39,13 +39,15 @@ I turn manual business processes into integrated software — from requirements 
 
 | Company | Role | Period |
 |---|---|---|
-| [Seek4Tech](https://www.seek4.tech) | Software & Automation Engineer | 2025 – now |
+| [Seek4Tech](https://www.seek4.tech) | Software & Automation Engineer | 2016 – now |
 | GWE Capital | Technical Lead, Solutions & Automation | 2024 – 2025 |
 | NextCap Asset | Tech Lead | 2023 – 2024 |
 | THEO3 Investimentos | Full-Stack Developer | 2022 – 2023 |
 | Speed Invest | Full-Stack Developer | 2021 – 2022 |
 | Yiyi Games | Back-End Developer | 2021 – 2022 |
 | EWZ Capital | Full-Stack Developer | 2019 – 2021 |
+| Espaço Sistemas e Pesquisas para Seguros | IT Support Analyst | 2019 – 2019 |
+| Colégio Divina Pastora | IT Support Analyst | 2018 – 2019 |
 
 Full details on [LinkedIn](https://www.linkedin.com/in/leonardo-caliope/).
 
