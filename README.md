@@ -23,6 +23,7 @@ I turn manual business processes into integrated software, from requirements and
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,ts,nestjs,py,react,nextjs,postgres,mongodb,docker,aws,azure,gcp&perline=12" />
 </p>
+
 ### 🚀 Products I've Built
  
 | Product | What it does |
